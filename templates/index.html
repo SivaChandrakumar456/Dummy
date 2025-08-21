@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat Bot</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Chat Bot</h1>
+      </header>
+      <main class="main">
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <form id="chat-form" class="composer" autocomplete="off">
+          <input id="message-input" type="text" placeholder="Type a message..." aria-label="Message" />
+          <button id="send-btn" type="submit">Send</button>
+        </form>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+  </html>
+
